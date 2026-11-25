@@ -1,0 +1,244 @@
+{
+  "release": "models-2026-11-24",
+  "scope": "Four final Donut models and four preselected successful synthetic demo PDFs",
+  "models": [
+    {
+      "task": "date",
+      "asset": "will-ai-date.zip",
+      "files": [
+        {
+          "path": "models/date/added_tokens.json",
+          "bytes": 106,
+          "sha256": "be858905b5f4b458437fadd8bb69f6becd6943f2ef67785204a4b5a86fcfcdc6"
+        },
+        {
+          "path": "models/date/config.json",
+          "bytes": 5333,
+          "sha256": "8e6d76fa325c2fd964ea4300365f99789c21155cb9727b1109bbfd0e533f5c26"
+        },
+        {
+          "path": "models/date/generation_config.json",
+          "bytes": 246,
+          "sha256": "967003234b22e2549a015eb1f88cc5b6e5f2dd542298c10a0ca147984081d4bc"
+        },
+        {
+          "path": "models/date/model.safetensors",
+          "bytes": 809074840,
+          "sha256": "a3977a3d8494ea37d9cc59231047103293c52e1f941e79606a38608fe880e65c"
+        },
+        {
+          "path": "models/date/preprocessor_config.json",
+          "bytes": 467,
+          "sha256": "2543667bbdf87739f8a310e4e3ae293579eab0a33328855e76015b25cecccec9"
+        },
+        {
+          "path": "models/date/sentencepiece.bpe.model",
+          "bytes": 1296245,
+          "sha256": "cb9e3dce4c326195d08fc3dd0f7e2eee1da8595c847bf4c1a9c78b7a82d47e2d"
+        },
+        {
+          "path": "models/date/special_tokens_map.json",
+          "bytes": 1078,
+          "sha256": "9441c5fa0eda22b587ff1ddd43940849a1b00be869402709fbef36ce6c0a4d81"
+        },
+        {
+          "path": "models/date/tokenizer.json",
+          "bytes": 4007939,
+          "sha256": "c9a82eed84cbfe7042a14ca03a79da7f6ae7a649c30df527a6a9ea29999da808"
+        },
+        {
+          "path": "models/date/tokenizer_config.json",
+          "bytes": 2130,
+          "sha256": "644138ea77de2df1b48ae28e80dad916399c750bf9225afecb4df48e928b874a"
+        }
+      ],
+      "archive_bytes": 753133496,
+      "archive_sha256": "aaf5acc68fff58c6d638d480ace688354ce919c5971398f799a1d21c96413b5b"
+    },
+    {
+      "task": "name",
+      "asset": "will-ai-name.zip",
+      "files": [
+        {
+          "path": "models/name/added_tokens.json",
+          "bytes": 1050,
+          "sha256": "4932ad9eefd1235f7ea550545fccfde59a693e2ef7967913968f2bb877182713"
+        },
+        {
+          "path": "models/name/config.json",
+          "bytes": 5334,
+          "sha256": "666f94e51b986a6a506dd77b04bf2ac92c859f0c8cc4ccb893159e0c9892a4bc"
+        },
+        {
+          "path": "models/name/generation_config.json",
+          "bytes": 245,
+          "sha256": "55b7bd3fc42c4df0ee03adc584892a946316ab560f60a47047c31bf2b2b0038c"
+        },
+        {
+          "path": "models/name/model.safetensors",
+          "bytes": 809316504,
+          "sha256": "4bc0de32eed56b0528a30a093508cc5c0d1f6ad15cf5627de7e6f1ccf6cd2ff5"
+        },
+        {
+          "path": "models/name/preprocessor_config.json",
+          "bytes": 467,
+          "sha256": "2543667bbdf87739f8a310e4e3ae293579eab0a33328855e76015b25cecccec9"
+        },
+        {
+          "path": "models/name/sentencepiece.bpe.model",
+          "bytes": 1296245,
+          "sha256": "cb9e3dce4c326195d08fc3dd0f7e2eee1da8595c847bf4c1a9c78b7a82d47e2d"
+        },
+        {
+          "path": "models/name/special_tokens_map.json",
+          "bytes": 1078,
+          "sha256": "a4b6881a6aecd947c52c07bdd94e1bf293a8e2c98c6bddb1960b881d6ab8d84b"
+        },
+        {
+          "path": "models/name/tokenizer.json",
+          "bytes": 3703042,
+          "sha256": "85373dd841964a0cfc72d8c4ec78c542d562726535b158b79713786846f35188"
+        },
+        {
+          "path": "models/name/tokenizer_config.json",
+          "bytes": 14161,
+          "sha256": "7e2c8bd029cfa4344c2418c6f00e7e267fb6d0a4a09a29e9c445fce9c109969c"
+        }
+      ],
+      "archive_bytes": 753078608,
+      "archive_sha256": "bd86ad8e3e64edec2be0c65fadb7530acde8d57aa602ca0fcd440646ab84d668"
+    },
+    {
+      "task": "number_general",
+      "asset": "will-ai-number-general.zip",
+      "files": [
+        {
+          "path": "models/number_general/added_tokens.json",
+          "bytes": 235,
+          "sha256": "52cababc1d97fb960d2c5740c7c2bc3ffeb2511f0b547dc2d00049f994d2d60f"
+        },
+        {
+          "path": "models/number_general/config.json",
+          "bytes": 5336,
+          "sha256": "d88e674841c439c19a07c9fbb9d1b770cb6cdb7fc87931305ded38c7bd1f8a57"
+        },
+        {
+          "path": "models/number_general/generation_config.json",
+          "bytes": 674160,
+          "sha256": "953a50ba637e2db6c63028dede6fbf9dc2690cc2fc11bf733eedf08fd8ca1fff"
+        },
+        {
+          "path": "models/number_general/model.safetensors",
+          "bytes": 809107608,
+          "sha256": "ced6bb6a51664a1053325d619023b4ecd9f2836c2f90464393b77e48e7660ca3"
+        },
+        {
+          "path": "models/number_general/preprocessor_config.json",
+          "bytes": 467,
+          "sha256": "b5f5852e793f6301af5b2a1031266e8ebb693d8e83f41d6bd9ef0c5390e712d4"
+        },
+        {
+          "path": "models/number_general/sentencepiece.bpe.model",
+          "bytes": 1296245,
+          "sha256": "cb9e3dce4c326195d08fc3dd0f7e2eee1da8595c847bf4c1a9c78b7a82d47e2d"
+        },
+        {
+          "path": "models/number_general/special_tokens_map.json",
+          "bytes": 1080,
+          "sha256": "f6828d38b57bd36919af4d1d68e8375f94eecdaac932f92dab03adb4f6f22f3b"
+        },
+        {
+          "path": "models/number_general/tokenizer.json",
+          "bytes": 3694619,
+          "sha256": "5858495a24615fb03eb40de559e6517a69728e059c355a7cdb334f9e3ae82c56"
+        },
+        {
+          "path": "models/number_general/tokenizer_config.json",
+          "bytes": 5834,
+          "sha256": "9abe05f07b404d0342cf06b531cfb0f00262f6c3b15289bd67be03cf0f42f1ed"
+        }
+      ],
+      "archive_bytes": 753047534,
+      "archive_sha256": "b3341705fbdbfc9ab8c347d7e8942db762b0fec13e1288ebb1d9b1e3479f3d0e"
+    },
+    {
+      "task": "number_modern",
+      "asset": "will-ai-number-modern.zip",
+      "files": [
+        {
+          "path": "models/number_modern/added_tokens.json",
+          "bytes": 235,
+          "sha256": "52cababc1d97fb960d2c5740c7c2bc3ffeb2511f0b547dc2d00049f994d2d60f"
+        },
+        {
+          "path": "models/number_modern/config.json",
+          "bytes": 5337,
+          "sha256": "c9e81479c99854305071110d71e1cefe252730d88ac1423de77f2746ee6f0898"
+        },
+        {
+          "path": "models/number_modern/generation_config.json",
+          "bytes": 674160,
+          "sha256": "953a50ba637e2db6c63028dede6fbf9dc2690cc2fc11bf733eedf08fd8ca1fff"
+        },
+        {
+          "path": "models/number_modern/model.safetensors",
+          "bytes": 809107608,
+          "sha256": "1f859caa77f41085f6a8ab82f3a7a9f200172ce96b1da33ba004d9e7ebc40b33"
+        },
+        {
+          "path": "models/number_modern/preprocessor_config.json",
+          "bytes": 467,
+          "sha256": "b5f5852e793f6301af5b2a1031266e8ebb693d8e83f41d6bd9ef0c5390e712d4"
+        },
+        {
+          "path": "models/number_modern/sentencepiece.bpe.model",
+          "bytes": 1296245,
+          "sha256": "cb9e3dce4c326195d08fc3dd0f7e2eee1da8595c847bf4c1a9c78b7a82d47e2d"
+        },
+        {
+          "path": "models/number_modern/special_tokens_map.json",
+          "bytes": 1080,
+          "sha256": "f6828d38b57bd36919af4d1d68e8375f94eecdaac932f92dab03adb4f6f22f3b"
+        },
+        {
+          "path": "models/number_modern/tokenizer.json",
+          "bytes": 3694619,
+          "sha256": "5858495a24615fb03eb40de559e6517a69728e059c355a7cdb334f9e3ae82c56"
+        },
+        {
+          "path": "models/number_modern/tokenizer_config.json",
+          "bytes": 5834,
+          "sha256": "9abe05f07b404d0342cf06b531cfb0f00262f6c3b15289bd67be03cf0f42f1ed"
+        }
+      ],
+      "archive_bytes": 753074071,
+      "archive_sha256": "501ce064810514ce6b7f9e6c3ec9b70da9f3550de6b882fcc15fab5ad1541586"
+    }
+  ],
+  "demo_pdfs": [
+    {
+      "file": "01_Цифровой_номер.pdf",
+      "bytes": 426818,
+      "sha256": "7f52a39a479eeb891e92be1ff7702304729c0cd984c6d2a912f838296a5822f1",
+      "all_four_fields_match": true
+    },
+    {
+      "file": "02_Номер_с_буквой.pdf",
+      "bytes": 801928,
+      "sha256": "d56a3d17442a953c38cc500693ecfd7aeb957a477dac47b3a733ce40051ad076",
+      "all_four_fields_match": true
+    },
+    {
+      "file": "03_Длинный_номер.pdf",
+      "bytes": 700114,
+      "sha256": "0d6ea2a7c3bcc1491b20e5f8f44b042f8692ab9ba3fb212def16e810a68cb6b3",
+      "all_four_fields_match": true
+    },
+    {
+      "file": "04_Длинный_номер_на_второй_странице.pdf",
+      "bytes": 1059251,
+      "sha256": "89d92f68e4f19db3e5c71e73fd20c9985f96dc716e1c3639cb845056fbee9575",
+      "all_four_fields_match": true
+    }
+  ]
+}
