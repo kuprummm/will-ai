@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+runtime/
+tmp/
+datasets/
+deliveries/
+runs/
+archive_demo/data/
+*.sqlite*
+*.log
+models/*/
+*.safetensors
+*.bin
+*.zip
+settings.json
