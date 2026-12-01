@@ -1,0 +1,48 @@
+name: Publish reviewed source bundle
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [SOURCE_BUNDLE.zip]
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'kuprummm/will-ai' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # official checkout v4.2.2
+        with:
+          ref: main
+      - name: Verify and publish the reviewed files
+        shell: python
+        run: |
+          import hashlib, pathlib, subprocess, zipfile
+          archive = pathlib.Path('SOURCE_BUNDLE.zip')
+          assert hashlib.sha256(archive.read_bytes()).hexdigest() == '127dd7a45c0865b1b854430ac70403f6d80e95ecbd54c04f0e5dd44f221c14aa', 'Unexpected source bundle'
+          root = pathlib.Path.cwd().resolve()
+          paths = []
+          with zipfile.ZipFile(archive) as z:
+              assert z.testzip() is None
+              for entry in z.infolist():
+                  p = pathlib.PurePosixPath(entry.filename)
+                  assert not p.is_absolute() and '..' not in p.parts
+                  assert p.parts[0] not in ('.git', '.github', 'runtime', '.venv', 'datasets', 'runs')
+                  assert p.suffix.lower() not in ('.sqlite', '.sqlite3', '.log', '.safetensors', '.bin')
+                  target = (root / str(p)).resolve()
+                  assert target.is_relative_to(root)
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(z.read(entry))
+                  paths.append(str(p))
+          def git(*args): return subprocess.run(['git', *args], check=True)
+          git('config', 'user.name', 'github-actions[bot]')
+          git('config', 'user.email', '41898282+github-actions[bot]@users.noreply.github.com')
+          git('add', '--', *paths)
+          result = subprocess.run(['git', 'diff', '--cached', '--quiet'])
+          if result.returncode == 1:
+              git('commit', '-m', 'Publish reviewed Will AI sources and synthetic evidence')
+              git('push', 'origin', 'HEAD:main')
+          elif result.returncode != 0:
+              raise RuntimeError('git diff failed')
+          print('Verified and published', len(paths), 'reviewed files')
