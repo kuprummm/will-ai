@@ -1,0 +1,23 @@
+{"time": "2026-11-30T20:07:29.982388+03:00", "event": "job_status", "status": "recognizing", "file_index": 0}
+{"time": "2026-11-30T20:07:29.982388+03:00", "event": "step", "text": "Загрузка локальных моделей и распознавание PDF", "file_index": 0}
+{"time": "2026-11-30T20:07:31.384525+03:00", "event": "model_event", "model_event": "device", "name": "NVIDIA GeForce RTX 5080", "file_index": 0}
+{"time": "2026-11-30T20:07:31.385027+03:00", "event": "model_event", "model_event": "stage", "key": "name", "title": "Прежняя A · ФИО", "index": 0, "file_index": 0}
+{"time": "2026-11-30T20:07:41.060707+03:00", "event": "model_event", "model_event": "result", "key": "name", "version": "A", "file_index": 0, "title": "Прежняя A · ФИО", "values": {"fio": "Дорофеева Виктория Юрьевна"}, "raw": "<s_name_extract>Дорофеева Виктория Юрьевна</s>", "seconds": 0.54}
+{"time": "2026-11-30T20:07:41.194314+03:00", "event": "model_event", "model_event": "stage", "key": "scan", "title": "Прежняя A · Даты", "index": 1, "file_index": 0}
+{"time": "2026-11-30T20:07:48.552060+03:00", "event": "model_event", "model_event": "result", "key": "scan", "version": "A", "file_index": 0, "title": "Прежняя A · Даты", "values": {"birth_date": "None", "will_date": "12.12.2017"}, "raw": "<s_will_extract> {\"birth_date\":\"None\",\"will_date\":\"12.12.2017\"}</s>", "seconds": 0.25}
+{"time": "2026-11-30T20:07:48.652639+03:00", "event": "model_event", "model_event": "stage", "key": "number", "title": "Прежняя A · Номер", "index": 2, "file_index": 0}
+{"time": "2026-11-30T20:07:56.046758+03:00", "event": "model_event", "model_event": "result", "key": "number", "version": "A", "file_index": 0, "title": "Прежняя A · Номер", "values": {"number": "63340"}, "raw": "<s_number_extract>63340</s>", "seconds": 0.23}
+{"time": "2026-11-30T20:07:56.181271+03:00", "event": "model_event", "model_event": "done", "failed": 0, "file_index": 0}
+{"time": "2026-11-30T20:07:56.181771+03:00", "event": "model_event", "model_event": "validation_stage", "title": "Проверка ответов ИИ по OCR документа", "file_index": 0}
+{"time": "2026-11-30T20:07:56.781388+03:00", "event": "model_event", "model_event": "document_check", "errors": ["OCR документа не подтвердил birth_date"], "evidence": {"fio": {"page": 1, "text": "дорофеева виктория юрьевна"}, "will_date": {"page": 1, "text": "двенадцатого декабря две тысячи семнадцатого"}, "number": {"page": 1, "text": "63340"}}, "file_index": 0}
+{"time": "2026-11-30T20:07:57.422852+03:00", "event": "values", "values": {"fio": "Дорофеева Виктория Юрьевна", "birth_date": "None", "will_date": "12.12.2017", "number": "63340"}, "raw": {"name": "<s_name_extract>Дорофеева Виктория Юрьевна</s>", "scan": "<s_will_extract> {\"birth_date\":\"None\",\"will_date\":\"12.12.2017\"}</s>", "number": "<s_number_extract>63340</s>"}, "file_index": 0}
+{"time": "2026-11-30T20:07:57.423349+03:00", "event": "step", "text": "Проверка реквизитов по OCR исходного PDF", "file_index": 0}
+{"time": "2026-11-30T20:07:57.423850+03:00", "event": "document_check", "errors": ["OCR документа не подтвердил birth_date"], "evidence": {"fio": {"page": 1, "text": "дорофеева виктория юрьевна"}, "will_date": {"page": 1, "text": "двенадцатого декабря две тысячи семнадцатого"}, "number": {"page": 1, "text": "63340"}}, "file_index": 0}
+{"time": "2026-11-30T20:07:57.424350+03:00", "event": "status", "text": "Ожидается решение в нашей программе: OCR документа не подтвердил birth_date", "file_index": 0}
+{"time": "2026-11-30T20:08:43.694725+03:00", "event": "job_status", "status": "filling", "file_index": 0}
+{"time": "2026-11-30T20:08:46.149776+03:00", "event": "step", "text": "Ввод реквизитов в окно архива", "file_index": 0}
+{"time": "2026-11-30T20:08:48.829126+03:00", "event": "screen_values", "values": {"fio": "Дорофеева Виктория Юрьевна", "birth_date": "None", "will_date": "12.12.2017", "number": "63340"}, "file_index": 0}
+{"time": "2026-11-30T20:08:48.829626+03:00", "event": "step", "text": "Сохранение и проверка результата по экрану", "file_index": 0}
+{"time": "2026-11-30T20:08:49.762969+03:00", "event": "job_status", "status": "saved", "values": {"fio": "Дорофеева Виктория Юрьевна", "birth_date": "None", "will_date": "12.12.2017", "number": "63340"}, "file_index": 0}
+{"time": "2026-11-30T20:08:49.763968+03:00", "event": "finished", "counts": {"saved": 1}}
+{"time": "2026-11-30T20:08:49.764468+03:00", "event": "run_closed"}

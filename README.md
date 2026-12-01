@@ -17,7 +17,7 @@
 Веса: [четыре модели Donut](https://github.com/kuprummm/will-ai/releases/tag/models-2026-11-24).
 
 1. Скачать `WillAI-app-20261201.zip` и **все** `WillAI-runtime-part-*.zip` из текущего выпуска. Распаковать каждый в одну и ту же папку: получится общий каталог `WillAI`.
-2. Скачать `will-ai-name.zip`, `will-ai-date.zip`, `will-ai-number-general.zip`, `will-ai-number-modern.zip` из выпуска моделей. Распаковать их **в `WillAI/models`**, чтобы появились `models/name`, `models/date`, `models/number_general`, `models/number_modern`.
+2. Скачать `will-ai-name.zip`, `will-ai-date.zip`, `will-ai-number-general.zip`, `will-ai-number-modern.zip` из выпуска моделей. Распаковать их **в `WillAI`** (ZIP уже содержит каталог `models`), чтобы появились `models/name`, `models/date`, `models/number_general`, `models/number_modern`.
 3. Сверить SHA256 по манифестам выпусков. Не удалять скрытую папку `.venv`: она содержит библиотеки.
 4. Выполнить из `WillAI`: `runtime\python.exe -B screen_automation\check_transfer.py`. Эта проверка подтверждает целостность, импорты и локальный OCR, но не заменяет проверку экрана.
 5. Открыть `WillArchive.exe`, затем `WillAI.exe`. Выбрать режим «Новое дело» или «Прикрепить к существующему», добавить учебный PDF из `archive_demo/examples` и начать обработку.

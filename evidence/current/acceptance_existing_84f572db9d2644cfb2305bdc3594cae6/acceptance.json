@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "scope": "real model + OCR + screen-input acceptance on synthetic PDFs; not a real-document accuracy estimate",
+  "session": "<PROJECT>\\runs\\acceptance_existing_84f572db9d2644cfb2305bdc3594cae6",
+  "database_read_only_audit": "<PROJECT>\\tmp\\full-automation-qa-e2aca8fe1188474598b85a0ba631a1af.sqlite3",
+  "production_integration": "screenshots, actual mouse and Unicode keyboard; no archive API or SQLite access by production driver",
+  "mode": "existing",
+  "documents": [
+    {
+      "file": "01_Цифровой_номер.pdf",
+      "case_id": 1,
+      "model_values": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "birth_date": "None",
+        "will_date": "12.12.2017",
+        "number": "63340"
+      },
+      "stored_values": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "birth_date": "None",
+        "will_date": "12.12.2017",
+        "number": "63340"
+      },
+      "operator_decisions": [
+        {
+          "kind": "document",
+          "reason": "OCR документа не подтвердил birth_date",
+          "values": {
+            "fio": "Дорофеева Виктория Юрьевна",
+            "birth_date": "None",
+            "will_date": "12.12.2017",
+            "number": "63340"
+          },
+          "allow_existing_edit": false,
+          "saved_confirmed": false,
+          "time": "2026-11-30T20:08:42.967756+03:00"
+        }
+      ],
+      "document_check": {
+        "errors": [
+          "OCR документа не подтвердил birth_date"
+        ],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "дорофеева виктория юрьевна"
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двенадцатого декабря две тысячи семнадцатого"
+          },
+          "number": {
+            "page": 1,
+            "text": "63340"
+          }
+        }
+      },
+      "screen_confirmation": {
+        "saved_status": "Дело №1 сохранено",
+        "attachment_ocr": "Скан: 01_ЦИфровой номер.",
+        "page_label_ocr": "Страница 1 / 1",
+        "expected_filename": "01_Цифровой_номер.pdf",
+        "expected_pages": 1
+      },
+      "source_pdf_sha256": "7f52a39a479eeb891e92be1ff7702304729c0cd984c6d2a912f838296a5822f1",
+      "original_pdf_bytes_equal": true
+    }
+  ],
+  "source_sha256": {
+    "automation_app.py": "f3027217ba79ce5a261ecda16c3765a07445f2f8c29fb6bded4d2e816c6f7f49",
+    "screen_automation\\pipeline.py": "31a6d6eb260db6d65da5676eb26621857420380eb36c74b02099751d944296cb",
+    "screen_automation\\screen_driver.py": "cce1fa9be6eb943f6795d1696517467084273135e98c0b120bd7c58912689727",
+    "screen_automation\\win_input.py": "a1af5ee4a828a9ad8fe2c6730b408467cf5fb824631c696414dd2cc932238873"
+  }
+}

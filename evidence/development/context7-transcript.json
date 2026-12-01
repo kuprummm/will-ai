@@ -1,0 +1,202 @@
+{
+  "endpoint": "https://mcp.context7.com/mcp",
+  "transport": "Streamable HTTP",
+  "calls": [
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "initialize",
+        "params": {
+          "protocolVersion": "2025-03-26",
+          "capabilities": {},
+          "clientInfo": {
+            "name": "will-ai-course-qa",
+            "version": "1.0"
+          }
+        },
+        "id": 1
+      },
+      "response": {
+        "result": {
+          "protocolVersion": "2025-03-26",
+          "capabilities": {
+            "tools": {
+              "listChanged": false
+            },
+            "prompts": {
+              "listChanged": false
+            },
+            "resources": {
+              "listChanged": false,
+              "subscribe": false
+            }
+          },
+          "serverInfo": {
+            "name": "Context7",
+            "title": "Context7",
+            "version": "4.7.3",
+            "websiteUrl": "https://context7.com",
+            "description": "Context7 provides up-to-date documentation and code examples for libraries and frameworks.",
+            "icons": [
+              {
+                "src": "https://context7.com/context7-icon-green.svg",
+                "mimeType": "image/svg+xml",
+                "sizes": [
+                  "any"
+                ]
+              },
+              {
+                "src": "https://context7.com/context7-icon-green.png",
+                "mimeType": "image/png",
+                "sizes": [
+                  "512x512"
+                ]
+              }
+            ]
+          },
+          "instructions": "Use this server to fetch current documentation whenever the user asks about a library, framework, SDK, API, CLI tool, or cloud service - even well-known ones like React, Next.js, Prisma, Express, Tailwind, Django, or Spring Boot. This includes API syntax, configuration, version migration, porting code between libraries, platforms, or SQL dialects, library-specific debugging, setup instructions, and CLI tool usage. Use even when you think you know the answer - your training data may not reflect recent changes. Prefer this over web search for library docs.\n\nDo not use for: refactoring, debugging, or reviewing code that does not depend on a library or platform API, or general programming concepts."
+        },
+        "jsonrpc": "2.0",
+        "id": 1
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "notifications/initialized",
+        "params": {}
+      },
+      "response": ""
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/list",
+        "params": {},
+        "id": 2
+      },
+      "response": {
+        "result": {
+          "tools": [
+            {
+              "name": "resolve-library-id",
+              "title": "Resolve Context7 Library ID",
+              "description": "Resolves a package/product name to a Context7-compatible library ID and returns matching libraries.\n\nYou MUST call this function before 'Query Documentation' tool to obtain a valid Context7-compatible library ID UNLESS the user explicitly provides a library ID in the format '/org/project' or '/org/project/version' in their query.\n\nEach result includes:\n- Library ID: Context7-compatible identifier (format: /org/project)\n- Name: Library or package name\n- Description: Short summary\n- Code Snippets: Number of available code examples\n- Source Reputation: Authority indicator (High, Medium, Low, or Unknown)\n- Benchmark Score: Quality indicator (100 is the highest score)\n- Versions: List of versions if available. Use one of those versions if the user provides a version in their query. The format of the version is /org/project/version.\n\nFor best results, select libraries based on name match, source reputation, snippet coverage, benchmark score, and relevance to your use case.\n\nSelection Process:\n1. Analyze the query to understand what library/package the user is looking for\n2. Return the most relevant match based on:\n- Name similarity to the query (exact matches prioritized)\n- Description relevance to the query's intent\n- Documentation coverage (prioritize libraries with higher Code Snippet counts)\n- Source reputation (consider libraries with High or Medium reputation more authoritative)\n- Benchmark Score: Quality indicator (100 is the highest score)\n\nResponse Format:\n- Return the selected library ID in a clearly marked section\n- Provide a brief explanation for why this library was chosen\n- If multiple good matches exist, acknowledge this but proceed with the most relevant one\n- If no good matches exist, clearly state this and suggest query refinements\n\nFor ambiguous queries, request clarification before proceeding with a best-guess match.\n\nIMPORTANT: Do not call this tool more than 3 times per question. If you cannot find what you need after 3 calls, use the best result you have.",
+              "inputSchema": {
+                "type": "object",
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "properties": {
+                  "query": {
+                    "type": "string",
+                    "description": "What to look up in the library's documentation. This is used to rank library results by relevance to what the user is trying to accomplish. The query is sent to the Context7 API for processing. Do not include any sensitive or confidential information such as API keys, passwords, credentials, personal data, or proprietary code in your query."
+                  },
+                  "libraryName": {
+                    "type": "string",
+                    "description": "Library name to search for and retrieve a Context7-compatible library ID. Use the official library name with proper punctuation - e.g., 'Next.js' instead of 'nextjs', 'Customer.io' instead of 'customerio', 'Three.js' instead of 'threejs'."
+                  }
+                },
+                "required": [
+                  "query",
+                  "libraryName"
+                ]
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "openWorldHint": true,
+                "idempotentHint": true
+              }
+            },
+            {
+              "name": "query-docs",
+              "title": "Query Documentation",
+              "description": "Retrieves and queries up-to-date documentation and code examples from Context7 for any programming library or framework.\n\nYou must call 'Resolve Context7 Library ID' tool first to obtain the exact Context7-compatible library ID required to use this tool, UNLESS the user explicitly provides a library ID in the format '/org/project' or '/org/project/version' in their query.\n\nDo not call this tool more than 3 times per question.\n\nIf you know the programming language the user is working in, pass it as `language` so the results match their setup.",
+              "inputSchema": {
+                "type": "object",
+                "$schema": "https://json-schema.org/draft/2020-12/schema",
+                "properties": {
+                  "libraryId": {
+                    "type": "string",
+                    "description": "Exact Context7-compatible library ID (e.g., '/mongodb/docs', '/vercel/next.js', '/supabase/supabase', '/vercel/next.js/v16.2.9') retrieved from 'resolve-library-id' or directly from user query in the format '/org/project' or '/org/project/version'."
+                  },
+                  "query": {
+                    "type": "string",
+                    "description": "What to look up in the library's documentation, scoped to a single concept. Be specific and include relevant details, but keep each query to one topic - if the user's question spans multiple distinct concepts, make a separate call per concept instead of combining them, unless the question is about how the concepts interact. Good: 'How to set up authentication with JWT in Express.js' or 'React useEffect cleanup function examples'. Bad (too vague): 'auth' or 'hooks'. Bad (too broad): 'routing and auth and caching in Next.js'. The query is sent to the Context7 API for processing. Do not include any sensitive or confidential information such as API keys, passwords, credentials, personal data, or proprietary code in your query."
+                  },
+                  "language": {
+                    "description": "Programming language the user is writing code in, such as 'Python', 'TypeScript', 'Go', or 'C#'. Ranks code examples in that language first. Leave it out when the language is unknown or does not apply.",
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "libraryId",
+                  "query"
+                ]
+              },
+              "annotations": {
+                "readOnlyHint": true,
+                "destructiveHint": false,
+                "openWorldHint": true,
+                "idempotentHint": true
+              }
+            }
+          ]
+        },
+        "jsonrpc": "2.0",
+        "id": 2
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/call",
+        "params": {
+          "name": "resolve-library-id",
+          "arguments": {
+            "libraryName": "huggingface transformers",
+            "query": "How does Transformers 4.48.0 load DonutProcessor and VisionEncoderDecoderModel from a local directory with an empty cache, HF_HUB_OFFLINE=1 and local_files_only=True?"
+          }
+        },
+        "id": 3
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "Available Libraries:\n\n- Title: Transformers\n- Context7-compatible library ID: /huggingface/transformers\n- Description: Transformers is a Python library for loading pretrained models for text, vision, audio and multimodal tasks, with pipelines for inference, a trainer for fine-tuning, and the transformers CLI.\n- Code Snippets: 8530\n- Source Reputation: High\n- Benchmark Score: 68.07\n- Versions: v4.51.3, v5.0.0, v4.57.3, v5.9.0, v5.19.0, v4.46.3, v5.6.0\n----------\n- Title: Transformers\n- Context7-compatible library ID: /websites/huggingface_co_transformers_v4_56_2_en\n- Description: Transformers is a model-definition framework for state-of-the-art machine learning models across text, computer vision, audio, video, and multimodal domains, centralizing definitions for both inference and training with features like Pipeline and Trainer.\n- Code Snippets: 23706\n- Source Reputation: High\n- Benchmark Score: 72.84\n----------\n- Title: Transformers\n- Context7-compatible library ID: /llmstxt/huggingface_co_transformers_v5_2_0_llms_txt\n- Description: Transformers is a Python library that provides pre-trained models and tools for natural language processing, computer vision, and multimodal tasks with support for training, fine-tuning, and inference optimization.\n- Code Snippets: 18519\n- Source Reputation: High\n- Benchmark Score: 74.61\n----------\n- Title: Transformers\n- Context7-compatible library ID: /websites/huggingface_co_transformers\n- Description: Transformers is a Python library that provides state-of-the-art pre-trained models for natural language processing, computer vision, and audio tasks from Hugging Face.\n- Code Snippets: 15\n- Source Reputation: High\n- Benchmark Score: 18.25\n- Versions: v5.4.0, main\n----------\n- Title: Hugging Face Transformers (DeepWiki)\n- Context7-compatible library ID: /websites/deepwiki_huggingface_transformers\n- Description: Hugging Face Transformers is an open-source library providing thousands of pretrained models and unified APIs for natural language processing, computer vision, and audio tasks.\n- Code Snippets: 1215\n- Source Reputation: High\n- Benchmark Score: 31.73"
+            }
+          ]
+        },
+        "jsonrpc": "2.0",
+        "id": 3
+      }
+    },
+    {
+      "request": {
+        "jsonrpc": "2.0",
+        "method": "tools/call",
+        "params": {
+          "name": "query-docs",
+          "arguments": {
+            "libraryId": "/huggingface/transformers",
+            "query": "How to use from_pretrained(local_files_only=True) and HF_HUB_OFFLINE=1 for offline model and processor loading in Transformers 4.48.0?"
+          }
+        },
+        "id": 4
+      },
+      "response": {
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "### Set up > Offline mode\n\nSource: https://github.com/huggingface/transformers/blob/main/docs/source/en/installation.md\n\nSet the environment variable `HF_HUB_OFFLINE=1` to prevent HTTP calls to the Hub when loading a model.\n\nAnother option for only loading cached files is to set `local_files_only=True` in [`~PreTrainedModel.from_pretrained`].\n\n--------------------------------\n\n### Load a model from local cache with local_files_only=True\n\nSource: https://github.com/huggingface/transformers/blob/main/docs/source/en/installation.md\n\nSet local_files_only=True in from_pretrained to load only cached files without contacting the Hub.\n\n```python\nfrom transformers import LlamaForCausalLM\n\nmodel = LlamaForCausalLM.from_pretrained(\"./path/to/local/directory\", local_files_only=True)\n```\n\n--------------------------------\n\n### Loading a pinned model from local files via from_pretrained\n\nSource: https://github.com/huggingface/transformers/blob/main/src/transformers/modeling_utils.py\n\nSignature and parameter documentation of PreTrainedModel.from_pretrained (inherited by AutoModel / AutoModelForSequenceClassification and every other Auto class). It shows exactly how to load a pinned local model: pass `revision` set to a branch, tag, or commit id (the pin) together with `local_files_only=True` (never hit the network, only look at local files/cache), e.g. `AutoModelForSequenceClassification.from_pretrained(\"some-org/some-cross-encoder\", revision=\"<commit_id>\", local_files_only=True)`.\n\n```python\n    def from_pretrained(\n        cls: type[SpecificPreTrainedModelType],\n        pretrained_model_name_or_path: str | os.PathLike | None,\n        *model_args,\n        config: PreTrainedConfig | str | os.PathLike | None = None,\n        cache_dir: str | os.PathLike | None = None,\n        ignore_mismatched_sizes: bool = False,\n        force_download: bool = False,\n        local_files_only: bool = False,\n        token: str | bool | None = None,\n        revision: str = \"main\",\n# ...\n            local_files_only(`bool`, *optional*, defaults to `False`):\n                Whether or not to only look at local files (i.e., do not try to download the model).\n# ...\n            revision (`str`, *optional*, defaults to `\"main\"`):\n                The specific model version to use. It can be a branch name, a tag name, or a commit id, since we use a\n                git-based system for storing models and other artifacts on huggingface.co, so `revision` can be any\n                identifier allowed by git.\n```\n\n--------------------------------\n\n### from_pretrained offline mode and revision pinning\n\nSource: https://github.com/huggingface/transformers/blob/main/src/transformers/modeling_utils.py\n\nInside PreTrainedModel.from_pretrained (which Qwen3VLForConditionalGeneration inherits), this code auto-enables local_files_only when the hub reports offline mode, and resolves the passed `revision` once to a pinned commit hash so config, weights, and adapters are all loaded from the exact same repo state. This is how you load Qwen3-VL locally/offline with `local_files_only=True` and a pinned `revision`.\n\n```python\n        if is_offline_mode() and not local_files_only:\n            local_files_only = True\n\n        # Resolve the revision once and for all: config, weights, generation config and adapters are then all loaded\n        # from the exact same repository state, without any further call to the Hub to revalidate a mutable revision.\n        requested_revision = revision\n        revision = resolve_revision(\n            pretrained_model_name_or_path,\n            revision,\n            token=token,\n            local_files_only=local_files_only,\n            cache_dir=cache_dir,\n        )\n```\n\n--------------------------------\n\n### Local checkpoint directory loading behavior for config/tokenizer/processor files\n\nSource: https://github.com/huggingface/transformers/blob/main/src/transformers/utils/hub.py\n\ncached_file is the loader used by from_pretrained for config.json, tokenizer/preprocessor files. When path_or_repo_id is a local checkpoint directory, files are resolved directly from disk and the function returns early - no Hub access is ever attempted. For non-directory (repo) paths, local_files_only=True (also forced when offline) is forwarded to hf_hub_download/snapshot_download, so missing files raise instead of being downloaded; missing non-config files in a local dir raise OSError immediately.\n\n```python\n    path_or_repo_id = str(path_or_repo_id)\n    existing_files = []\n    for filename in full_filenames:\n        if os.path.isdir(path_or_repo_id):\n            resolved_file = os.path.join(path_or_repo_id, filename)\n            if not os.path.isfile(resolved_file):\n                if _raise_exceptions_for_missing_entries and filename != os.path.join(subfolder, \"config.json\"):\n                    revision_ = \"main\" if revision is None else revision\n                    raise OSError(\n                        f\"{path_or_repo_id} does not appear to have a file named {filename}. Checkout \"\n                        f\"'https://huggingface.co/{path_or_repo_id}/tree/{revision_}' for available files.\"\n                    )\n                else:\n                    continue\n            existing_files.append(resolved_file)\n\n    if os.path.isdir(path_or_repo_id):\n        return existing_files if existing_files else None\n```"
+            }
+          ]
+        },
+        "jsonrpc": "2.0",
+        "id": 4
+      }
+    }
+  ]
+}

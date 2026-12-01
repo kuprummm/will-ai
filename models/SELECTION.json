@@ -1,0 +1,32 @@
+{
+  "test_manifest_sha256": "fc6a9c88e5e77d67e6262b3ebe56975a7e2d953c9ba3a7f3636234e4140abe07",
+  "selection": [
+    {
+      "task": "name",
+      "active_directory": "C:\\Projects\\Institute\\Fundamental Informatics\\Course Project\\Will AI\\models\\donut_final_2000\\name",
+      "checkpoint": "C:\\Projects\\Institute\\Fundamental Informatics\\Course Project\\Will AI\\experiments\\donut_layout_10000_v1\\tasks\\name\\checkpoint-12500",
+      "documents": 50000,
+      "test_exact": 2000,
+      "test_count": 2000,
+      "weights_sha256": "4bc0de32eed56b0528a30a093508cc5c0d1f6ad15cf5627de7e6f1ccf6cd2ff5"
+    },
+    {
+      "task": "date",
+      "active_directory": "C:\\Projects\\Institute\\Fundamental Informatics\\Course Project\\Will AI\\models\\donut_final_2000\\date",
+      "checkpoint": "C:\\Projects\\Institute\\Fundamental Informatics\\Course Project\\Will AI\\experiments\\donut_layout_10000_v1\\tasks\\date\\checkpoint-9375",
+      "documents": 37500,
+      "test_exact": 2000,
+      "test_count": 2000,
+      "weights_sha256": "a3977a3d8494ea37d9cc59231047103293c52e1f941e79606a38608fe880e65c"
+    },
+    {
+      "task": "number",
+      "active_directory": "C:\\Projects\\Institute\\Fundamental Informatics\\Course Project\\Will AI\\models\\donut_final_2000\\number_general",
+      "checkpoint": "C:\\Projects\\Institute\\Fundamental Informatics\\Course Project\\Will AI\\experiments\\donut_layout_10000_v1\\tasks\\number\\checkpoint-30000",
+      "documents": 120000,
+      "test_exact": 1996,
+      "test_count": 2000,
+      "weights_sha256": "ced6bb6a51664a1053325d619023b4ecd9f2836c2f90464393b77e48e7660ca3"
+    }
+  ]
+}

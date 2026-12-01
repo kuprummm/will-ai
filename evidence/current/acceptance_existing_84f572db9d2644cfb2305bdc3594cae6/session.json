@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "created": "2026-11-30T20:07:29.974380+03:00",
+  "models": "<PROJECT>\\models\\donut_final_2000",
+  "mode": "existing",
+  "device": "auto",
+  "integration": "screen_mouse_keyboard_ocr_only",
+  "profile": {
+    "version": 1,
+    "title": "Электронный архив",
+    "client_size": [
+      1320,
+      840
+    ],
+    "dpi": 96,
+    "description": "Client-relative screen coordinates calibrated on the independent archive. Recalibrate on a different layout, size or DPI.",
+    "delay": 0.25,
+    "timeout": 18,
+    "points": {
+      "new_case": [
+        448,
+        132
+      ],
+      "open_case": [
+        296,
+        132
+      ],
+      "search": [
+        860,
+        129
+      ],
+      "first_row": [
+        500,
+        228
+      ],
+      "back": [
+        297,
+        132
+      ],
+      "fio": [
+        440,
+        214
+      ],
+      "birth_date": [
+        440,
+        281
+      ],
+      "absent": [
+        254,
+        317
+      ],
+      "will_date": [
+        440,
+        375
+      ],
+      "number": [
+        440,
+        442
+      ],
+      "pdf_path": [
+        440,
+        509
+      ],
+      "save": [
+        318,
+        607
+      ]
+    },
+    "regions": {
+      "heading": [
+        230,
+        0,
+        1000,
+        100
+      ],
+      "fio": [
+        248,
+        202,
+        670,
+        228
+      ],
+      "birth_date": [
+        248,
+        269,
+        670,
+        295
+      ],
+      "will_date": [
+        248,
+        363,
+        670,
+        389
+      ],
+      "number": [
+        248,
+        430,
+        670,
+        456
+      ],
+      "absent": [
+        248,
+        310,
+        263,
+        325
+      ],
+      "attachment": [
+        245,
+        581,
+        695,
+        613
+      ],
+      "status": [
+        0,
+        815,
+        1100,
+        840
+      ],
+      "page_count": [
+        850,
+        171,
+        976,
+        204
+      ],
+      "list_first": [
+        330,
+        205,
+        1140,
+        253
+      ],
+      "list_second": [
+        330,
+        253,
+        1140,
+        301
+      ]
+    }
+  },
+  "documents": [
+    {
+      "pdf": "<PROJECT>\\archive_demo\\examples\\01_Цифровой_номер.pdf",
+      "pdf_sha256": "7f52a39a479eeb891e92be1ff7702304729c0cd984c6d2a912f838296a5822f1",
+      "status": "saved",
+      "model_values": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "birth_date": "None",
+        "will_date": "12.12.2017",
+        "number": "63340"
+      },
+      "raw": {
+        "name": "<s_name_extract>Дорофеева Виктория Юрьевна</s>",
+        "scan": "<s_will_extract> {\"birth_date\":\"None\",\"will_date\":\"12.12.2017\"}</s>",
+        "number": "<s_number_extract>63340</s>"
+      },
+      "values": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "birth_date": "None",
+        "will_date": "12.12.2017",
+        "number": "63340"
+      },
+      "warnings": [],
+      "document_check": {
+        "errors": [
+          "OCR документа не подтвердил birth_date"
+        ],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "дорофеева виктория юрьевна"
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двенадцатого декабря две тысячи семнадцатого"
+          },
+          "number": {
+            "page": 1,
+            "text": "63340"
+          }
+        }
+      },
+      "operator_decisions": [
+        {
+          "kind": "document",
+          "reason": "OCR документа не подтвердил birth_date",
+          "values": {
+            "fio": "Дорофеева Виктория Юрьевна",
+            "birth_date": "None",
+            "will_date": "12.12.2017",
+            "number": "63340"
+          },
+          "allow_existing_edit": false,
+          "saved_confirmed": false,
+          "time": "2026-11-30T20:08:42.967756+03:00"
+        }
+      ],
+      "screen_verified": true,
+      "saved_status": "Дело №1 сохранено"
+    }
+  ],
+  "summary": {
+    "saved": 1
+  }
+}

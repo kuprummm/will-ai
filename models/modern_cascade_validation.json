@@ -1,0 +1,14 @@
+{
+  "checkpoint": "C:\\Projects\\Institute\\Fundamental Informatics\\Course Project\\Will AI\\experiments\\modern_number_20000_v1\\tasks\\number\\checkpoint-22500",
+  "weights_sha256": "1f859caa77f41085f6a8ab82f3a7a9f200172ce96b1da33ba004d9e7ebc40b33",
+  "manifest_sha256": "fc6a9c88e5e77d67e6262b3ebe56975a7e2d953c9ba3a7f3636234e4140abe07",
+  "eligible_long_numbers": 387,
+  "routed": 387,
+  "general_exact": 384,
+  "cascade_exact": 387,
+  "specialist_exact": 387,
+  "general_exact_routed": 384,
+  "combined_exact_routed": 387,
+  "format_fallbacks": 0,
+  "errors": []
+}

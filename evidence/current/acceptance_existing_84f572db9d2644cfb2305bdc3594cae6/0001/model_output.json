@@ -1,0 +1,14 @@
+{
+  "values": {
+    "fio": "Дорофеева Виктория Юрьевна",
+    "birth_date": "None",
+    "will_date": "12.12.2017",
+    "number": "63340"
+  },
+  "raw": {
+    "name": "<s_name_extract>Дорофеева Виктория Юрьевна</s>",
+    "scan": "<s_will_extract> {\"birth_date\":\"None\",\"will_date\":\"12.12.2017\"}</s>",
+    "number": "<s_number_extract>63340</s>"
+  },
+  "warnings": []
+}

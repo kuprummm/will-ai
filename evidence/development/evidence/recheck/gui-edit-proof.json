@@ -1,0 +1,16 @@
+{
+  "before": {
+    "fio": "Дорофеева Виктория Юрьевна",
+    "birth_date": "None",
+    "will_date": "12.12.2017",
+    "number": "63340"
+  },
+  "after": {
+    "fio": "Примеров Демонстрационный Иванович",
+    "birth_date": "None",
+    "will_date": "12.12.2017",
+    "number": "63340"
+  },
+  "exact": true,
+  "mode": "Tk entry editing and Save JSON button through real native save dialog"
+}

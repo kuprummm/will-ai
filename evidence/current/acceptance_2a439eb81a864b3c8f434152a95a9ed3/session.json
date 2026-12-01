@@ -1,0 +1,316 @@
+{
+  "version": 1,
+  "created": "2026-11-30T19:55:20.540861+03:00",
+  "models": "<PROJECT>\\models\\donut_final_2000",
+  "mode": "new",
+  "device": "auto",
+  "integration": "screen_mouse_keyboard_ocr_only",
+  "profile": {
+    "version": 1,
+    "title": "Электронный архив",
+    "client_size": [
+      1320,
+      840
+    ],
+    "dpi": 96,
+    "description": "Client-relative screen coordinates calibrated on the independent archive. Recalibrate on a different layout, size or DPI.",
+    "delay": 0.25,
+    "timeout": 18,
+    "points": {
+      "new_case": [
+        448,
+        132
+      ],
+      "open_case": [
+        296,
+        132
+      ],
+      "search": [
+        860,
+        129
+      ],
+      "first_row": [
+        500,
+        228
+      ],
+      "back": [
+        297,
+        132
+      ],
+      "fio": [
+        440,
+        214
+      ],
+      "birth_date": [
+        440,
+        281
+      ],
+      "absent": [
+        254,
+        317
+      ],
+      "will_date": [
+        440,
+        375
+      ],
+      "number": [
+        440,
+        442
+      ],
+      "pdf_path": [
+        440,
+        509
+      ],
+      "save": [
+        318,
+        607
+      ]
+    },
+    "regions": {
+      "heading": [
+        230,
+        0,
+        1000,
+        100
+      ],
+      "fio": [
+        248,
+        202,
+        670,
+        228
+      ],
+      "birth_date": [
+        248,
+        269,
+        670,
+        295
+      ],
+      "will_date": [
+        248,
+        363,
+        670,
+        389
+      ],
+      "number": [
+        248,
+        430,
+        670,
+        456
+      ],
+      "absent": [
+        248,
+        310,
+        263,
+        325
+      ],
+      "attachment": [
+        245,
+        581,
+        695,
+        613
+      ],
+      "status": [
+        0,
+        815,
+        1100,
+        840
+      ],
+      "page_count": [
+        850,
+        171,
+        976,
+        204
+      ],
+      "list_first": [
+        330,
+        205,
+        1140,
+        253
+      ],
+      "list_second": [
+        330,
+        253,
+        1140,
+        301
+      ]
+    }
+  },
+  "documents": [
+    {
+      "pdf": "<PROJECT>\\archive_demo\\examples\\04_Длинный_номер_на_второй_странице.pdf",
+      "pdf_sha256": "89d92f68e4f19db3e5c71e73fd20c9985f96dc716e1c3639cb845056fbee9575",
+      "status": "saved",
+      "model_values": {
+        "fio": "Комаров Святослав Павлович",
+        "birth_date": "26.07.1994",
+        "will_date": "20.10.2022",
+        "number": "77/195-н/77-2022-296-8673"
+      },
+      "raw": {
+        "name": "<s_name_extract>Комаров Святослав Павлович</s>",
+        "scan": "<s_will_extract> {\"birth_date\":\"26.07.1994\",\"will_date\":\"20.10.2022\"}</s>",
+        "number": "Общая модель\n<s_number_extract>77/195-н/77-2022-296-8673</s>\n\nМодель современных номеров\n<s_number_extract>77/195-н/77-2022-296-8673</s>"
+      },
+      "values": {
+        "fio": "Комаров Святослав Павлович",
+        "birth_date": "26.07.1994",
+        "will_date": "20.10.2022",
+        "number": "77/195-н/77-2022-296-8673"
+      },
+      "warnings": [],
+      "document_check": {
+        "errors": [],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "комаров святослав павлович"
+          },
+          "birth_date": {
+            "page": 1,
+            "text": "26 июля 1994",
+            "gap": 2
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двадцатого октября две тысячи двадцать второго"
+          },
+          "number": {
+            "page": 2,
+            "text": "77/195-н/77-2022-296-8673"
+          }
+        }
+      },
+      "screen_verified": true,
+      "saved_status": "Дело №5 сохранено"
+    }
+  ],
+  "profile_history": [
+    {
+      "version": 1,
+      "title": "Электронный архив",
+      "client_size": [
+        1320,
+        840
+      ],
+      "dpi": 96,
+      "description": "Client-relative screen coordinates calibrated on the independent archive. Recalibrate on a different layout, size or DPI.",
+      "delay": 0.25,
+      "timeout": 18,
+      "points": {
+        "new_case": [
+          448,
+          132
+        ],
+        "open_case": [
+          296,
+          132
+        ],
+        "search": [
+          860,
+          129
+        ],
+        "first_row": [
+          500,
+          228
+        ],
+        "back": [
+          297,
+          132
+        ],
+        "fio": [
+          440,
+          214
+        ],
+        "birth_date": [
+          440,
+          281
+        ],
+        "absent": [
+          254,
+          317
+        ],
+        "will_date": [
+          440,
+          375
+        ],
+        "number": [
+          440,
+          442
+        ],
+        "pdf_path": [
+          440,
+          509
+        ],
+        "save": [
+          318,
+          607
+        ]
+      },
+      "regions": {
+        "heading": [
+          230,
+          0,
+          1000,
+          100
+        ],
+        "fio": [
+          248,
+          202,
+          670,
+          228
+        ],
+        "birth_date": [
+          248,
+          269,
+          670,
+          295
+        ],
+        "will_date": [
+          248,
+          363,
+          670,
+          389
+        ],
+        "number": [
+          248,
+          430,
+          670,
+          456
+        ],
+        "absent": [
+          248,
+          310,
+          263,
+          325
+        ],
+        "attachment": [
+          245,
+          581,
+          695,
+          613
+        ],
+        "status": [
+          0,
+          815,
+          1100,
+          840
+        ],
+        "list_first": [
+          330,
+          205,
+          1140,
+          253
+        ],
+        "list_second": [
+          330,
+          253,
+          1140,
+          301
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "saved": 1
+  }
+}
