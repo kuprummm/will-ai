@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "title": "Электронный архив",
+  "client_size": [1320, 840],
+  "dpi": 96,
+  "description": "Client-relative screen coordinates calibrated on the independent archive. Recalibrate on a different layout, size or DPI.",
+  "delay": 0.25,
+  "timeout": 18,
+  "points": {
+    "new_case": [448, 132], "open_case": [296, 132], "search": [860, 129],
+    "first_row": [500, 228], "back": [297, 132],
+    "fio": [440, 214], "birth_date": [440, 281], "absent": [254, 317],
+    "will_date": [440, 375], "number": [440, 442], "pdf_path": [440, 509],
+    "save": [318, 607]
+  },
+  "regions": {
+    "heading": [230, 0, 1000, 100],
+    "fio": [248, 202, 670, 228], "birth_date": [248, 269, 670, 295],
+    "will_date": [248, 363, 670, 389], "number": [248, 430, 670, 456],
+    "absent": [248, 310, 263, 325],
+    "attachment": [245, 581, 695, 613],
+    "status": [0, 815, 1100, 840],
+    "page_count": [850, 171, 976, 204],
+    "list_first": [330, 205, 1140, 253], "list_second": [330, 253, 1140, 301]
+  }
+}
