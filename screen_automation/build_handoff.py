@@ -27,7 +27,7 @@ def main():
     selected += list((ROOT / 'archive_demo/examples').glob('*'))
     selected += [p for p in (ROOT / 'will_automation').rglob('*') if p.is_file()
                  and '__pycache__' not in p.parts and p.suffix in ('.py', '.xlsx')]
-    selected += [ROOT / 'json_review/compare.py']
+    selected += [ROOT / 'json_review/compare.py', ROOT / 'json_review/report_folder.py']
     selected += [p for p in (ROOT / 'screen_automation').glob('*')
                  if p.is_file() and p.name != 'diagnose_ocr.py']
     selected += list((ROOT / 'screen_automation/ocr-data').glob('*'))

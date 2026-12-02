@@ -33,6 +33,10 @@ def main():
     import transformers
     import huggingface_hub
     import tkinter
+    # Check the viewer's transitive imports as well as the automation entrypoint.
+    # This catches a missing json_review/report_folder.py before GUI startup.
+    import app as pdf_viewer
+    from json_review.report_folder import choose_report_file
     from will_automation.model_layout import ModelLayout
     from screen_automation.checks import image_text
     layout_errors = ModelLayout.from_models_dir(ROOT / 'models').validate()
