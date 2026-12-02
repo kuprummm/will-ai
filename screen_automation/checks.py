@@ -36,6 +36,10 @@ def validate_document(pdf, values):
     try:
         confirmed, evidence = read_ocr(pdf.read_bytes(), values)
         for field in FIELDS:
+            if field == 'birth_date' and canonical(field, values.get(field)) == 'None':
+                # None is an allowed model answer, not an OCR claim about the scan.
+                evidence[field] = {'status': 'skipped', 'reason': 'model_returned_none'}
+                continue
             if not confirmed[field] or normalize(field, confirmed[field]) != normalize(field, values.get(field)):
                 errors.append('OCR документа не подтвердил ' + field)
     except Exception as error:

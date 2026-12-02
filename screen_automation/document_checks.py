@@ -136,7 +136,7 @@ def verify_ocr(pages, ai):
             # The historical pattern allows punctuation between name tokens.
             confirmed['fio'] = values['fio']
             evidence['fio'] = found
-    if 'fio' in evidence and values['birth_date']:
+    if 'fio' in evidence and values['birth_date'] and values['birth_date'] != 'None':
         closest = None
         for index, page in enumerate(pages, 1):
             names = list(re.finditer(name_pattern, page))
