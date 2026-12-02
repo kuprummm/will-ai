@@ -1,0 +1,57 @@
+{
+  "repo_id": "naver-clova-ix/donut-base",
+  "revision": "a959cf33c20e09215873e338299c900f57047c61",
+  "official_url": "https://huggingface.co/naver-clova-ix/donut-base/tree/a959cf33c20e09215873e338299c900f57047c61",
+  "source_weights": {
+    "file": "pytorch_model.bin",
+    "bytes": 809168699,
+    "sha256": "749f6e487d0cdbd7362d8b6a909174b93506d8631da0d15a6108bb6512ad5f48",
+    "official_lfs_sha256": "749f6e487d0cdbd7362d8b6a909174b93506d8631da0d15a6108bb6512ad5f48"
+  },
+  "tasks": [
+    {
+      "task": "name",
+      "experiment": "donut_layout_10000_v1",
+      "checkpoint": "checkpoint-12500",
+      "weights_sha256": "4bc0de32eed56b0528a30a093508cc5c0d1f6ad15cf5627de7e6f1ccf6cd2ff5",
+      "unique_training_pdfs": 10000,
+      "validation_pdfs": 400,
+      "training_presentations": 50000,
+      "exact_on_selection_set": 2000,
+      "selection_set_size": 2000
+    },
+    {
+      "task": "date",
+      "experiment": "donut_layout_10000_v1",
+      "checkpoint": "checkpoint-9375",
+      "weights_sha256": "a3977a3d8494ea37d9cc59231047103293c52e1f941e79606a38608fe880e65c",
+      "unique_training_pdfs": 10000,
+      "validation_pdfs": 400,
+      "training_presentations": 37500,
+      "exact_on_selection_set": 2000,
+      "selection_set_size": 2000
+    },
+    {
+      "task": "number",
+      "experiment": "donut_layout_10000_v1",
+      "checkpoint": "checkpoint-30000",
+      "weights_sha256": "ced6bb6a51664a1053325d619023b4ecd9f2836c2f90464393b77e48e7660ca3",
+      "unique_training_pdfs": 20000,
+      "validation_pdfs": 400,
+      "training_presentations": 120000,
+      "exact_on_selection_set": 1996,
+      "selection_set_size": 2000
+    },
+    {
+      "task": "number_modern",
+      "experiment": "modern_number_20000_v1",
+      "checkpoint": "checkpoint-22500",
+      "weights_sha256": "1f859caa77f41085f6a8ab82f3a7a9f200172ce96b1da33ba004d9e7ebc40b33",
+      "unique_training_pdfs": 20000,
+      "subset_size": 387,
+      "general_exact": 384,
+      "cascade_exact": 387
+    }
+  ],
+  "protocol_note": "The final 2000 synthetic PDFs were used to select weights; 387 modern numbers are a subset, not an additional independent test."
+}
