@@ -304,12 +304,28 @@
     "bytes": 1591
   },
   "report/README.md": {
-    "sha256": "5b1594bf6a1e3d5b3f1ac8980be75d901f2a360b32c3477875182eadc35e4199",
-    "bytes": 3201
+    "sha256": "2f4378ef02c6874be76689ac2eb07519d4ec1f8b89d8d87b1e03ef2703ea047c",
+    "bytes": 3330
+  },
+  "report/illustrations/README.md": {
+    "sha256": "6f5d9afdddcdb67ec71559b58c929c060bdf7743d5e7a0094d6e75da558f9b68",
+    "bytes": 1825
+  },
+  "report/illustrations/archive-case.png": {
+    "sha256": "d3cc06bc642a45bf22187f1666849d620cda5027438d913f7534702383ec7a8e",
+    "bytes": 98923
+  },
+  "report/illustrations/archive-list.png": {
+    "sha256": "fca0100cdcef63cab119b8961c57af1908cb362d1b227d801a5aad4c50103934",
+    "bytes": 63180
+  },
+  "report/illustrations/illustrations.json": {
+    "sha256": "ddf0339f23c16b6d81c394d2830571b65eced0fccdbd25b3887009033d114638",
+    "bytes": 1768
   },
   "report/Отчёт_Will_AI_черновик.docx": {
-    "sha256": "c05cda469c53d8b8cceeeb1f57e005b868a1d10ff8128d1fe540194502a665f9",
-    "bytes": 305387
+    "sha256": "631a95caa16f5e98c6a9d2ca186720949716252022b89e95eb2638b3844afe2d",
+    "bytes": 207062
   },
   "run.bat": {
     "sha256": "1cffabad97879928006e83bff79a9e0b9067b923f2b5c797e81f2a2c5044ede8",
