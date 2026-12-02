@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-02",
+  "scope": "Illustrations only: list search followed by opening the same previously saved synthetic case. No new recognition or save was performed.",
+  "case_id": 5,
+  "pdf": "04_Длинный_номер_на_второй_странице.pdf",
+  "fields": {
+    "fio": "Комаров Святослав Павлович",
+    "birth_date": "26.07.1994",
+    "will_date": "20.10.2022",
+    "number": "77/195-н/77-2022-296-8673"
+  },
+  "source_pdf_sha256": "89d92f68e4f19db3e5c71e73fd20c9985f96dc716e1c3639cb845056fbee9575",
+  "images": {
+    "archive-list.png": "fca0100cdcef63cab119b8961c57af1908cb362d1b227d801a5aad4c50103934",
+    "archive-case.png": "d3cc06bc642a45bf22187f1666849d620cda5027438d913f7534702383ec7a8e"
+  },
+  "changed_docx_parts": [
+    "word/document.xml",
+    "word/media/coursework-archive.png",
+    "word/media/coursework-opened-case.png"
+  ],
+  "caption_edits": [
+    {
+      "before": "Рисунок А.1 - Сценарий прикрепления к существующему делу: поиск по номеру 63340, PDF 01 (синтетические данные)",
+      "after": "Рисунок А.1 - Дело № 5 в списке: поиск по реестровому номеру 77/195-н/77-2022-296-8673 (учебный PDF 04)"
+    },
+    {
+      "before": "Рисунок А.2 - Другой сценарий: новое дело по PDF 04 с длинным номером на второй странице (синтетические данные)",
+      "after": "Рисунок А.2 - Открытая карточка того же дела № 5 с реквизитами и прикреплённым двухстраничным PDF 04"
+    }
+  ]
+}
