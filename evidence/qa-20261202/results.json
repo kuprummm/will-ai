@@ -1,0 +1,303 @@
+{
+  "date": "2026-12-02",
+  "commit": "005853689f64cb2d601426725956d0677ccf72eb",
+  "release": "automation-2026-12-01 + none-fix-2026-12-02",
+  "screen": {
+    "new": {
+      "file": "04_Длинный_номер_на_второй_странице.pdf",
+      "case_id": 5,
+      "model_values": {
+        "fio": "Комаров Святослав Павлович",
+        "birth_date": "26.07.1994",
+        "will_date": "20.10.2022",
+        "number": "77/195-н/77-2022-296-8673"
+      },
+      "stored_values": {
+        "fio": "Комаров Святослав Павлович",
+        "birth_date": "26.07.1994",
+        "will_date": "20.10.2022",
+        "number": "77/195-н/77-2022-296-8673"
+      },
+      "document_check": {
+        "errors": [],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "комаров святослав павлович"
+          },
+          "birth_date": {
+            "page": 1,
+            "text": "26 июля 1994",
+            "gap": 2
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двадцатого октября две тысячи двадцать второго"
+          },
+          "number": {
+            "page": 2,
+            "text": "77/195-н/77-2022-296-8673"
+          }
+        }
+      },
+      "screen_confirmation": {
+        "saved_status": "Дело №5 сохранено",
+        "attachment_ocr": "Скан: 04_Длинный_номер_на_второй_странице.ра!",
+        "page_label_ocr": "Страница 1 /2",
+        "expected_filename": "04_Длинный_номер_на_второй_странице.pdf",
+        "expected_pages": 2
+      },
+      "source_pdf_sha256": "89d92f68e4f19db3e5c71e73fd20c9985f96dc716e1c3639cb845056fbee9575",
+      "original_pdf_bytes_equal": true,
+      "status": "PASS",
+      "operator_decisions": []
+    },
+    "existing": {
+      "file": "01_Цифровой_номер.pdf",
+      "case_id": 1,
+      "model_values": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "birth_date": "None",
+        "will_date": "12.12.2017",
+        "number": "63340"
+      },
+      "stored_values": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "birth_date": "None",
+        "will_date": "12.12.2017",
+        "number": "63340"
+      },
+      "document_check": {
+        "errors": [],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "дорофеева виктория юрьевна"
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двенадцатого декабря две тысячи семнадцатого"
+          },
+          "number": {
+            "page": 1,
+            "text": "63340"
+          },
+          "birth_date": {
+            "status": "skipped",
+            "reason": "model_returned_none"
+          }
+        }
+      },
+      "screen_confirmation": {
+        "saved_status": "Дело №1 сохранено",
+        "attachment_ocr": "Скан: 01_Цифровой_номер.ра?",
+        "page_label_ocr": "Страница 1 / 1",
+        "expected_filename": "01_Цифровой_номер.pdf",
+        "expected_pages": 1
+      },
+      "source_pdf_sha256": "7f52a39a479eeb891e92be1ff7702304729c0cd984c6d2a912f838296a5822f1",
+      "original_pdf_bytes_equal": true,
+      "status": "PASS",
+      "operator_decisions": []
+    }
+  },
+  "worker": [
+    {
+      "pdf": "01_Цифровой_номер.pdf",
+      "values": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "birth_date": "None",
+        "will_date": "12.12.2017",
+        "number": "63340"
+      },
+      "expected": {
+        "fio": "Дорофеева Виктория Юрьевна",
+        "will_date": "12.12.2017",
+        "birth_date": "None",
+        "number": "63340"
+      },
+      "document_check": {
+        "event": "document_check",
+        "errors": [],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "дорофеева виктория юрьевна"
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двенадцатого декабря две тысячи семнадцатого"
+          },
+          "number": {
+            "page": 1,
+            "text": "63340"
+          },
+          "birth_date": {
+            "status": "skipped",
+            "reason": "model_returned_none"
+          }
+        }
+      }
+    },
+    {
+      "pdf": "02_Номер_с_буквой.pdf",
+      "values": {
+        "fio": "Калашников Богдан Сергеевич",
+        "birth_date": "25.03.1945",
+        "will_date": "29.06.2003",
+        "number": "4л-4494"
+      },
+      "expected": {
+        "fio": "Калашников Богдан Сергеевич",
+        "will_date": "29.06.2003",
+        "birth_date": "25.03.1945",
+        "number": "4л-4494"
+      },
+      "document_check": {
+        "event": "document_check",
+        "errors": [],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "калашников богдан сергеевич"
+          },
+          "birth_date": {
+            "page": 1,
+            "text": "25 марта 1945",
+            "gap": 2
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двадцать девятое июня две тысячи третьего"
+          },
+          "number": {
+            "page": 1,
+            "text": "4л-4494"
+          }
+        }
+      }
+    },
+    {
+      "pdf": "03_Длинный_номер.pdf",
+      "values": {
+        "fio": "Чистяков Даниил Владимирович",
+        "birth_date": "None",
+        "will_date": "25.12.2019",
+        "number": "77/195-н/77-2019-502-2666"
+      },
+      "expected": {
+        "fio": "Чистяков Даниил Владимирович",
+        "will_date": "25.12.2019",
+        "birth_date": "None",
+        "number": "77/195-н/77-2019-502-2666"
+      },
+      "document_check": {
+        "event": "document_check",
+        "errors": [],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "чистяков даниил владимирович"
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двадцать пятого декабря две тысячи девятнадцатого"
+          },
+          "number": {
+            "page": 1,
+            "text": "77/195-н/77-2019-502-2666"
+          },
+          "birth_date": {
+            "status": "skipped",
+            "reason": "model_returned_none"
+          }
+        }
+      }
+    },
+    {
+      "pdf": "04_Длинный_номер_на_второй_странице.pdf",
+      "values": {
+        "fio": "Комаров Святослав Павлович",
+        "birth_date": "26.07.1994",
+        "will_date": "20.10.2022",
+        "number": "77/195-н/77-2022-296-8673"
+      },
+      "expected": {
+        "fio": "Комаров Святослав Павлович",
+        "will_date": "20.10.2022",
+        "birth_date": "26.07.1994",
+        "number": "77/195-н/77-2022-296-8673"
+      },
+      "document_check": {
+        "event": "document_check",
+        "errors": [],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "комаров святослав павлович"
+          },
+          "birth_date": {
+            "page": 1,
+            "text": "26 июля 1994",
+            "gap": 2
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двадцатого октября две тысячи двадцать второго"
+          },
+          "number": {
+            "page": 2,
+            "text": "77/195-н/77-2022-296-8673"
+          }
+        }
+      }
+    },
+    {
+      "pdf": "05_Без_второго_листа.pdf",
+      "values": {
+        "fio": "Комаров Святослав Павлович",
+        "birth_date": "26.07.1994",
+        "will_date": "20.10.2022",
+        "number": "1н-н-8704672"
+      },
+      "expected": null,
+      "document_check": {
+        "event": "document_check",
+        "errors": [
+          "Некорректное или пустое поле: number",
+          "OCR документа не подтвердил number"
+        ],
+        "evidence": {
+          "fio": {
+            "page": 1,
+            "text": "комаров святослав павлович"
+          },
+          "birth_date": {
+            "page": 1,
+            "text": "26 июля 1994",
+            "gap": 2
+          },
+          "will_date": {
+            "page": 1,
+            "text": "двадцатого октября две тысячи двадцать второго"
+          }
+        }
+      }
+    }
+  ],
+  "viewer_retest": {
+    "scope": "Disposable copy with locally supplied missing json_review/report_folder.py added. Tk form and save button, file dialog destination provided by harness.",
+    "before": {
+      "fio": "Дорофеева Виктория Юрьевна",
+      "birth_date": "None",
+      "will_date": "12.12.2017",
+      "number": "63340"
+    },
+    "after": {
+      "fio": "Примеров Иван Петрович",
+      "birth_date": "None",
+      "will_date": "12.12.2017",
+      "number": "63340"
+    }
+  }
+}

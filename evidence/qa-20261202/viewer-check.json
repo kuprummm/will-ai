@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "gui_constructed": true,
+  "original_pdf_opened": true,
+  "saved_through_button": true,
+  "changed_fields": [
+    "fio"
+  ],
+  "before": {
+    "fio": "Дорофеева Виктория Юрьевна",
+    "birth_date": "None",
+    "will_date": "12.12.2017",
+    "number": "63340"
+  },
+  "after": {
+    "fio": "Примеров Иван Петрович",
+    "birth_date": "None",
+    "will_date": "12.12.2017",
+    "number": "63340"
+  },
+  "inference": "not run; supplied QA values used to verify editing and saving"
+}

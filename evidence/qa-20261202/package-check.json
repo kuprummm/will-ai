@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "status": "PASS",
+  "scope": "App component unpacked into an empty directory with all four original runtime ZIPs and byte-copied selected models. No new model inference in the viewer-edit check.",
+  "checks": [
+    {
+      "name": "viewer_imports_and_cli",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "complete_package",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "viewer_gui_edit",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "automation_unit",
+      "exit_code": 0,
+      "status": "PASS"
+    },
+    {
+      "name": "archive_unit",
+      "exit_code": 0,
+      "status": "PASS"
+    }
+  ],
+  "assets": {
+    "INSTALL.md": {
+      "bytes": 2937,
+      "sha256": "bc873c33f9fa2e3adb576b803ae25cabca660e5321adba34106d4e1ceb3a4407"
+    },
+    "WillAI-app-20261202.zip": {
+      "bytes": 7649780,
+      "sha256": "55d5cf6344bc729c1b5ee1980cdd7123ec2b2e65d0d1226d19dfb1c1754b022b"
+    },
+    "WillAI-viewer-fix-20261202.zip": {
+      "bytes": 1020,
+      "sha256": "9e794c2c139c7a17e193e951ca494c5afd69ef5ed64ad32859212ade48be3439"
+    }
+  },
+  "final_documentation_repack": {
+    "changed_files": [
+      "README.md"
+    ],
+    "complete_package_check": {
+      "status": "PASS",
+      "root": "<RECONSTRUCTED>/WillAI",
+      "checked_update_files": 101,
+      "checked_model_files": 36,
+      "errors": [],
+      "torch": "2.11.0+cu128",
+      "transformers": "4.48.0",
+      "huggingface_hub": "0.36.2",
+      "pymupdf": "1.28.0",
+      "pillow": "12.3.0",
+      "cuda_available": true,
+      "scope": "integrity, imports and local OCR only; real screen/input/save must be checked on the target laptop"
+    },
+    "code_identical_to_gui_and_unit_checks": true,
+    "viewer_fix_payload_matches_tested_module": true
+  }
+}
