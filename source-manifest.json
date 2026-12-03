@@ -36,8 +36,8 @@
     "bytes": 77
   },
   "README.md": {
-    "sha256": "7f2baa11d2986da504d29b39b83edc73756c1d4fa8d4b354b824b4fcdc085ebf",
-    "bytes": 19196
+    "sha256": "44ac850162f576d09b6b4b1f724918841cc679f6e3fff134b901bf82a0cae116",
+    "bytes": 20114
   },
   "README.txt": {
     "sha256": "f035fe34cc225eb2ba4890714f451b974921d6eeaf739bc9b663c5a5eee2456d",
@@ -299,13 +299,25 @@
     "sha256": "b23ede108e6ff40001a7877a576726dd3a631a6a3df99ec6c640dbd5f9135388",
     "bytes": 583
   },
+  "presentation/README.md": {
+    "sha256": "d81c30609bc585605ad9d5628db3791af3bd7e6c76597d429227d418c484207a",
+    "bytes": 2163
+  },
+  "presentation/Will_AI_pitch.pptx": {
+    "sha256": "f584fd9304162d8fb3ed3cbb5340131167b01c2909dced399e4ce48dbae24921",
+    "bytes": 121297
+  },
   "qa/verify_source_bundle.py": {
     "sha256": "cc4d0055a6f66e72ba82cd042071cbe55b5a3aab9518ceea520ccfc9122fddb6",
     "bytes": 1591
   },
   "report/README.md": {
-    "sha256": "2f4378ef02c6874be76689ac2eb07519d4ec1f8b89d8d87b1e03ef2703ea047c",
-    "bytes": 3330
+    "sha256": "0c6a7826f96f3238c66d7afb0e24f4431fba34817aef46e3519228252b8b97cb",
+    "bytes": 3514
+  },
+  "report/Will_AI_отчет.docx": {
+    "sha256": "4c286b8233a554b396ebb78689809e0d8c2a73478934a7f7e6ea97e2067e6906",
+    "bytes": 209579
   },
   "report/illustrations/README.md": {
     "sha256": "6f5d9afdddcdb67ec71559b58c929c060bdf7743d5e7a0094d6e75da558f9b68",
